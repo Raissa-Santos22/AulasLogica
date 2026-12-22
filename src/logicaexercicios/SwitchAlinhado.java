@@ -23,7 +23,7 @@ public class SwitchAlinhado {
         switch (subopcao){
             case 1 -> System.out.println(" Presunto e queijo");
             case 2 -> System.out.println(" Frango");
-            case 3 -> System.out.println("-Calabresa");
+            case 3 -> System.out.println("Calabresa");
         }
     }
 }
